@@ -1,0 +1,39 @@
+{
+ "window": [
+  1797351840,
+  1797437350
+ ],
+ "source": "data-api.polymarket.com/v2/trades taker_only default (true), usd = size*price",
+ "markets": {
+  "Spurs vs. Cavaliers": {
+   "condition": "0xcfaa352a2fa15a51ba8f6cbe3b08d1ba5f520cec395b18c3836ca650cb60b303",
+   "trades": 6387,
+   "usd": 2599510.12,
+   "pages": 7
+  },
+  "Nuggets vs. Trail Blazers": {
+   "condition": "0x6c4147a4e23b69b1e16b246950eb02a86d9fd5ae90fc7631b1f39768287d2517",
+   "trades": 4927,
+   "usd": 1432420.01,
+   "pages": 5
+  },
+  "Limoges: Sorribes Tormo vs Jacquemot": {
+   "condition": "0x01331861bc31f7fe7fd3a6915b2f3a3b73000000000000000000000000000000",
+   "trades": 1459,
+   "usd": 915288.04,
+   "pages": 2
+  },
+  "Kennesaw State vs. Tulsa": {
+   "condition": "0x01e3a72dc19ff1b09f2b84ce044cb3b906000000000000000000000000000000",
+   "trades": 1725,
+   "usd": 954664.78,
+   "pages": 2
+  },
+  "Nonthaburi 4: Boogaard vs Castelnuovo": {
+   "condition": "0x01563bc93fda4acf6b66059599a8d18b33000000000000000000000000000000",
+   "trades": 1141,
+   "usd": 620612.29,
+   "pages": 2
+  }
+ }
+}

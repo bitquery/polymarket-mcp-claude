@@ -1,0 +1,581 @@
+{
+ "summary": {
+  "1": {
+   "checked": 5,
+   "matched": 5
+  },
+  "2": {
+   "checked": 14,
+   "matched": 14
+  },
+  "3": {
+   "checked": 10,
+   "matched": 10
+  },
+  "4": {
+   "checked": 5,
+   "matched": 5
+  },
+  "5": {
+   "checked": 24,
+   "matched": 24
+  },
+  "6": {
+   "checked": 3,
+   "matched": 3
+  }
+ },
+ "checks": [
+  {
+   "prompt": 1,
+   "item": "Spurs vs. Cavaliers",
+   "mcp": 2599902.99,
+   "polymarket": 2599510.12,
+   "diff_pct": 0.015,
+   "naive_mcp": 2146045.76,
+   "naive_diff_pct": -17.4,
+   "ok": true
+  },
+  {
+   "prompt": 1,
+   "item": "Nuggets vs. Trail Blazers",
+   "mcp": 1432475.51,
+   "polymarket": 1432420.01,
+   "diff_pct": 0.004,
+   "naive_mcp": 1566182.42,
+   "naive_diff_pct": 9.3,
+   "ok": true
+  },
+  {
+   "prompt": 1,
+   "item": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot",
+   "mcp": 915288.04,
+   "polymarket": 915288.04,
+   "diff_pct": 0.0,
+   "naive_mcp": 1239093.59,
+   "naive_diff_pct": 35.4,
+   "ok": true
+  },
+  {
+   "prompt": 1,
+   "item": "Kennesaw State vs. Tulsa",
+   "mcp": 954724.83,
+   "polymarket": 954664.78,
+   "diff_pct": 0.006,
+   "naive_mcp": 810841.26,
+   "naive_diff_pct": -15.1,
+   "ok": true
+  },
+  {
+   "prompt": 1,
+   "item": "Nonthaburi 4: Thijs Boogaard vs Luca Castelnuovo",
+   "mcp": 620612.29,
+   "polymarket": 620612.29,
+   "diff_pct": 0.0,
+   "naive_mcp": 604435.66,
+   "naive_diff_pct": -2.6,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-03",
+   "mcp": 0.268,
+   "polymarket": 0.269,
+   "diff_cents": -0.1,
+   "naive_mcp": 0.271,
+   "naive_diff_cents": 0.2,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-04",
+   "mcp": 0.27,
+   "polymarket": 0.2705,
+   "diff_cents": -0.05,
+   "naive_mcp": 0.275,
+   "naive_diff_cents": 0.45,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-05",
+   "mcp": 0.276,
+   "polymarket": 0.2755,
+   "diff_cents": 0.05,
+   "naive_mcp": 0.324,
+   "naive_diff_cents": 4.85,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-06",
+   "mcp": 0.325,
+   "polymarket": 0.3225,
+   "diff_cents": 0.25,
+   "naive_mcp": 0.34,
+   "naive_diff_cents": 1.75,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-07",
+   "mcp": 0.339,
+   "polymarket": 0.3395,
+   "diff_cents": -0.05,
+   "naive_mcp": 0.363,
+   "naive_diff_cents": 2.35,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-08",
+   "mcp": 0.363,
+   "polymarket": 0.3625,
+   "diff_cents": 0.05,
+   "naive_mcp": 0.371,
+   "naive_diff_cents": 0.85,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-09",
+   "mcp": 0.371,
+   "polymarket": 0.3705,
+   "diff_cents": 0.05,
+   "naive_mcp": 0.399,
+   "naive_diff_cents": 2.85,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-10",
+   "mcp": 0.399,
+   "polymarket": 0.3985,
+   "diff_cents": 0.05,
+   "naive_mcp": 0.34,
+   "naive_diff_cents": -5.85,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-11",
+   "mcp": 0.34,
+   "polymarket": 0.3405,
+   "diff_cents": -0.05,
+   "naive_mcp": 0.317,
+   "naive_diff_cents": -2.35,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-12",
+   "mcp": 0.317,
+   "polymarket": 0.3165,
+   "diff_cents": 0.05,
+   "naive_mcp": 0.346,
+   "naive_diff_cents": 2.95,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-13",
+   "mcp": 0.346,
+   "polymarket": 0.3455,
+   "diff_cents": 0.05,
+   "naive_mcp": 0.36,
+   "naive_diff_cents": 1.45,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-14",
+   "mcp": 0.365,
+   "polymarket": 0.3605,
+   "diff_cents": 0.45,
+   "naive_mcp": 0.358,
+   "naive_diff_cents": -0.25,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-15",
+   "mcp": 0.358,
+   "polymarket": 0.3575,
+   "diff_cents": 0.05,
+   "naive_mcp": 0.338,
+   "naive_diff_cents": -1.95,
+   "ok": true
+  },
+  {
+   "prompt": 2,
+   "item": "2026-12-16",
+   "mcp": 0.358,
+   "polymarket": 0.3575,
+   "diff_cents": 0.05,
+   "naive_mcp": 0.358,
+   "naive_diff_cents": 0.05,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
+   "mcp": 275571.540464,
+   "polymarket": 275571.540464,
+   "naive_polymarket": 269264.485946,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0x0e8c67cff62868912d8ae14b6cd4246dde2613aa",
+   "mcp": 194917.429206,
+   "polymarket": 194917.429206,
+   "naive_polymarket": 194917.429206,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0x15a33d14ea2322a895f06146453790bb05630b52",
+   "mcp": 180596.826095,
+   "polymarket": 180596.826095,
+   "naive_polymarket": 180596.826095,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+   "mcp": 171776.584283,
+   "polymarket": 171776.584283,
+   "naive_polymarket": 171776.584283,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0x705d6100810198448e896b8e032e08fdc44d0a1e",
+   "mcp": 170224.555403,
+   "polymarket": 170224.555403,
+   "naive_polymarket": 170224.555403,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0x9aa0ab7a83d7241e6f1b0ab614ab6c71cbd2b7c6",
+   "mcp": 142226.543885,
+   "polymarket": 142226.543885,
+   "naive_polymarket": 142226.543885,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0x970aa613c436d3763cbd0719978d941824d37016",
+   "mcp": 125351.854968,
+   "polymarket": 125351.854968,
+   "naive_polymarket": 125351.854968,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0x629fc00d812171de2211f4ed1de67cf9c17f7407",
+   "mcp": 111660.854278,
+   "polymarket": 111660.854278,
+   "naive_polymarket": 111660.854278,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0x2aa2588790cb661aa3273347bad8195bca77a548",
+   "mcp": 100004.999633,
+   "polymarket": 100004.999633,
+   "naive_polymarket": 100004.999633,
+   "ok": true
+  },
+  {
+   "prompt": 3,
+   "item": "0xe734e7bf7cfb9e464681f71822f6c2f6be514f0c",
+   "mcp": 100000.517181,
+   "polymarket": 100000.517181,
+   "naive_polymarket": 100000.517181,
+   "ok": true
+  },
+  {
+   "prompt": 4,
+   "item": "markets traded",
+   "mcp": 244519,
+   "polymarket": 248001,
+   "diff_pct": -1.4,
+   "ok": true
+  },
+  {
+   "prompt": 4,
+   "item": "volume, USD",
+   "mcp": 65234730.29,
+   "polymarket": 65530481.459003,
+   "diff_pct": -0.45,
+   "ok": true
+  },
+  {
+   "prompt": 4,
+   "item": "fills",
+   "mcp": 961697,
+   "polymarket": 968353,
+   "diff_pct": -0.69,
+   "ok": true
+  },
+  {
+   "prompt": 4,
+   "item": "shares held in the Lisnard market",
+   "mcp": 275571.5405,
+   "polymarket": 275571.540464,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "prompt": 4,
+   "item": "profit on that position, USD",
+   "mcp": 69840.59999999999,
+   "polymarket": 69640.8159,
+   "diff_pct": 0.29,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Middle Tennessee Blue Raiders vs. Auburn Tigers: O/U 129.5",
+   "mcp": "0xa09b1fa37d5c6f1698a285d9f94ec37aba528baa779518b495cab4d34c6a740e",
+   "polymarket": "0xa09b1fa37d5c6f1698a285d9f94ec37aba528baa779518b495cab4d34c6a740e",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "US x Iran Effective Ceasefire by December 31?",
+   "mcp": "0x241a91b8d4d882e40a7fbd03ec3535be6a8652d1799ad77813704c5605dd9b0b",
+   "polymarket": "0x241a91b8d4d882e40a7fbd03ec3535be6a8652d1799ad77813704c5605dd9b0b",
+   "reproposed": true,
+   "was_disputed_flag": true,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "US x Iran Effective Ceasefire by November 30?",
+   "mcp": "0x241a91b8d4d882e40a7fbd03ec3535be6a8652d1799ad77813704c5605dd9b0b",
+   "polymarket": "0x241a91b8d4d882e40a7fbd03ec3535be6a8652d1799ad77813704c5605dd9b0b",
+   "reproposed": true,
+   "was_disputed_flag": true,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Will NVIDIA close below its pre-Jensen return closing low by December 31, 2026?",
+   "mcp": "0x519175d2be4c14d2f16eea26fbe4089cf0057b45bb8e9c9af7967147c3e691d2",
+   "polymarket": "0x519175d2be4c14d2f16eea26fbe4089cf0057b45bb8e9c9af7967147c3e691d2",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Will NVIDIA close below its pre-Jensen return closing low by December 18, 2026?",
+   "mcp": "0xbcf9b8d5f523cc7e245e813ba0aa53420b6965720f06349d848500fc9580c216",
+   "polymarket": "0xbcf9b8d5f523cc7e245e813ba0aa53420b6965720f06349d848500fc9580c216",
+   "reproposed": true,
+   "was_disputed_flag": true,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "OpenAI vs. Anthropic: First to another Millennium Prize Solution?",
+   "mcp": "0x73da7c1790bd942fdfb2c8cf680c86157bd9a63bd6f15f924e1dda54f357a7ad",
+   "polymarket": "0x73da7c1790bd942fdfb2c8cf680c86157bd9a63bd6f15f924e1dda54f357a7ad",
+   "reproposed": true,
+   "was_disputed_flag": true,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Will Polymarket mindshare hit 80% by December 31?",
+   "mcp": "0xe204a3d9aa7c14fbbe46596f53846a7a1fb3fc047f3b869cfe4c9ceb4fb13017",
+   "polymarket": "0xe204a3d9aa7c14fbbe46596f53846a7a1fb3fc047f3b869cfe4c9ceb4fb13017",
+   "reproposed": true,
+   "was_disputed_flag": true,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Le Moyne Dolphins vs. Fairfield Stags: O/U 133.5",
+   "mcp": "0x69bb8dd5e652a32c61a281ca66b06c54d4b5bed7553d1896b498356f971051d8",
+   "polymarket": "0x69bb8dd5e652a32c61a281ca66b06c54d4b5bed7553d1896b498356f971051d8",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Chargers vs. Raiders: 2Q O/U 5.5",
+   "mcp": "0xfc949c0fed810e1f7c3ce60b55eabc9b926ceac241c21fc0a72dcd34bc7bf4f3",
+   "polymarket": "0xfc949c0fed810e1f7c3ce60b55eabc9b926ceac241c21fc0a72dcd34bc7bf4f3",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Chargers vs. Raiders: 2Q O/U 6.5",
+   "mcp": "0xe6bebe257f81a0a42ad2347758137c086678170c139b27eb546898a24894e7a5",
+   "polymarket": "0xe6bebe257f81a0a42ad2347758137c086678170c139b27eb546898a24894e7a5",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Chargers vs. Raiders: 2Q O/U 7.5",
+   "mcp": "0x07fc9db1aea5a5cc6d65aa8b318f8978d2466ace317104710ba3eaa6df39cc52",
+   "polymarket": "0x07fc9db1aea5a5cc6d65aa8b318f8978d2466ace317104710ba3eaa6df39cc52",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Chiefs vs. Bengals: 2H O/U 25.5",
+   "mcp": "0xfa631703476ea17fe616e7c377ec140c4c799e213455ead9e0dcb643842c1619",
+   "polymarket": "0xfa631703476ea17fe616e7c377ec140c4c799e213455ead9e0dcb643842c1619",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Chiefs Team Total: O/U 20.5",
+   "mcp": "0x86920e427a85d3875647d63a99a996191dfb09527efb28c83bdeada09733bc20",
+   "polymarket": "0x86920e427a85d3875647d63a99a996191dfb09527efb28c83bdeada09733bc20",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Chiefs vs. Bengals: O/U 44.5",
+   "mcp": "0xaf7f5411f66f616061ee635d9991214f22734157a18a0631ff134bc9b9b2a807",
+   "polymarket": "0xaf7f5411f66f616061ee635d9991214f22734157a18a0631ff134bc9b9b2a807",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Israel x Iran ceasefire continues through December 13?",
+   "mcp": "0x1503347db73e54b7d7fc4a32b84d28990eb3eb9abb017cd13025e96b42cc366e",
+   "polymarket": "0x1503347db73e54b7d7fc4a32b84d28990eb3eb9abb017cd13025e96b42cc366e",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Central Arkansas Bears vs. Colorado Buffaloes: O/U 119.5",
+   "mcp": "0x0f6093daf860953b4ddcb6dbf78920dd464d57d132ae27a7b1758796e2e1da18",
+   "polymarket": "0x0f6093daf860953b4ddcb6dbf78920dd464d57d132ae27a7b1758796e2e1da18",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Knicks vs. Heat: 2Q O/U 52.5",
+   "mcp": "0xf571e2ff3584197c5a71cc82ec7c9cb6a14c21b73c5e3fea1006ffdddd7f61d9",
+   "polymarket": "0xf571e2ff3584197c5a71cc82ec7c9cb6a14c21b73c5e3fea1006ffdddd7f61d9",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Syrian troops enter Yemen by December 31, 2026?",
+   "mcp": "0x162086c954c887809a051435faa3d2a568d5eff14cd2e492ee970adddf4bce00",
+   "polymarket": "0x162086c954c887809a051435faa3d2a568d5eff14cd2e492ee970adddf4bce00",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Iran full airspace closure by December 15, 2026?",
+   "mcp": "0x973bb6f419bbf06f53fb3cf7e6e04d569fc346714492810a0207e051ad2af97c",
+   "polymarket": "0x973bb6f419bbf06f53fb3cf7e6e04d569fc346714492810a0207e051ad2af97c",
+   "reproposed": true,
+   "was_disputed_flag": true,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Israel military action against Syria by December 31, 2026?",
+   "mcp": "0x762424fed04362be4246105c53a7a187059efaa30657a9bbf8716bcbb01d9907",
+   "polymarket": "0x762424fed04362be4246105c53a7a187059efaa30657a9bbf8716bcbb01d9907",
+   "reproposed": true,
+   "was_disputed_flag": true,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Wyoming Cowboys vs. Colorado State Rams: O/U 162.5",
+   "mcp": "0x7077f492e531e8c5e9c4bf1ff583e046fcb47f977d68868fbb5c4bf2c03658db",
+   "polymarket": "0x7077f492e531e8c5e9c4bf1ff583e046fcb47f977d68868fbb5c4bf2c03658db",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Russia x Ukraine ceasefire agreement by May 31, 2027?",
+   "mcp": "0xf42ccc89df611df1d31363039ce9894781eceee5d4c46896a78fb83e2335c6fc",
+   "polymarket": "0xf42ccc89df611df1d31363039ce9894781eceee5d4c46896a78fb83e2335c6fc",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Denver Pioneers vs. UTSA Roadrunners: O/U 132.5",
+   "mcp": "0x1993adae318fccd531fba683c990528c2ad9ca09a44dcecd15fad5eee5562738",
+   "polymarket": "0x1993adae318fccd531fba683c990528c2ad9ca09a44dcecd15fad5eee5562738",
+   "reproposed": true,
+   "was_disputed_flag": false,
+   "ok": true
+  },
+  {
+   "prompt": 5,
+   "item": "Will Satoshi move any Bitcoin in 2026?",
+   "mcp": "0xa1b83d74beb5e38b4192a63203e41d3c0c70a57003b2c6ee0f4e1141ccc38062",
+   "polymarket": "0xa1b83d74beb5e38b4192a63203e41d3c0c70a57003b2c6ee0f4e1141ccc38062",
+   "reproposed": true,
+   "was_disputed_flag": true,
+   "ok": true
+  },
+  {
+   "prompt": 6,
+   "item": "winning outcome",
+   "mcp": "Yes",
+   "polymarket": [
+    1000000,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "prompt": 6,
+   "item": "winning shares not yet redeemed",
+   "mcp": 119301.191982,
+   "polymarket": 119301.191982,
+   "ok": true
+  },
+  {
+   "prompt": 6,
+   "item": "largest holder 0x00eca75f93d2dba8cd7c7e58cc1f0c26f1b78240",
+   "mcp": 38314.81922,
+   "polymarket": 38314.81922,
+   "naive_polymarket": null,
+   "ok": true
+  }
+ ]
+}
